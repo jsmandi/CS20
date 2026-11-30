@@ -20,12 +20,12 @@ public class StudentRoster {
             students[i] = userinput.nextLine();
         }
 
-        
+        // Print the roster header and display all stored student names
         System.out.println("\nStudent Roster");
         for (String student : students) {
             System.out.println(student);
         }
-
+        // Close the Scanner
         userinput.close();
     }
 }

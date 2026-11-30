@@ -3,7 +3,8 @@ import java.util.Scanner;
 
 public class CountLetters {
     public static void main(String[] args) {
-        int[] letterCounts = new int[26];
+    	// Array of size 26 where each index (0-25) represents a letter from A to Z
+    	int[] letterCounts = new int[26];
         Scanner userinput = new Scanner(System.in);
 
 
@@ -21,7 +22,7 @@ public class CountLetters {
         for (int i = 0; i < 26; i++) {
             System.out.println((char) ('A' + i) + ": " + letterCounts[i]);
         }
-
+        // Close the Scanner 
         userinput.close();
     }
 }

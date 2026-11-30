@@ -4,7 +4,8 @@ import java.util.Random;
 
 public class EvensAndOdds {
     public static void main(String[] args) {
-        int[] numbers = new int[25];
+    	// Create an array to store 25 integers
+    	int[] numbers = new int[25];
         Random rand = new Random();
 
      
@@ -12,7 +13,7 @@ public class EvensAndOdds {
             numbers[i] = rand.nextInt(100); 
         }
 
-
+        // Loop through the array and print only evens number
         System.out.println("EVEN:");
         for (int num : numbers) {
             if (num % 2 == 0) {
@@ -20,7 +21,7 @@ public class EvensAndOdds {
             }
         }
 
-     
+        // Loop through the array and print only odd number
         System.out.println("\nODD:");
         for (int num : numbers) {
             if (num % 2 != 0) {

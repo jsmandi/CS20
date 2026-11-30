@@ -9,7 +9,7 @@ public class Squares {
         for (int i = 0; i < squares.length; i++) {
             squares[i] = i * i;
         }
-
+        // Loop through the array and display each index with its stored square
         for (int i = 0; i < squares.length; i++) {
             System.out.println("Index " + i + ": " + squares[i]);
         }
