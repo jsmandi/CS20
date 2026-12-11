@@ -3,7 +3,7 @@ package Lesson4;
 // Add Phidgets Library
 import com.phidget22.*;
 
-public class Lesson4 {
+public class Lesson4Tasks {
     public static void main(String[] args) throws Exception {
         // Create
         TemperatureSensor temperatureSensor = new TemperatureSensor();

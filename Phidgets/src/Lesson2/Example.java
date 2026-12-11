@@ -2,7 +2,7 @@ package Lesson2;
 
 import com.phidget22.*;
 
-public class Practice {
+public class Example {
     public static void main(String[] args) throws Exception {
         
         // 1. Create objects for both buttons

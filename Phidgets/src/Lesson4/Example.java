@@ -6,7 +6,7 @@ import com.phidget22.*;
 
 
 
-public class Practice {
+public class Example {
   public static void main(String[] args) throws Exception{
 
       //Create | Here you have created a TemperatureSensor object. TemperatureSensor is a class in your Phidgets library that gathers temperature data from your Phidget. 

@@ -3,7 +3,7 @@ package Lesson5;
 //Add Phidgets Library | You added a file called phidget22 when configuring your project. Import gives you access to the Phidgets library code inside that file. 
 import com.phidget22.*;
 
-public class Practice {
+public class Example {
   public static void main(String[] args) throws Exception{
 
       //Create | Here you've created a HumiditySensor and a TemperatureSensor object for your Humidity Phidget. This allows you to access both temperature and humidity data from your Phidget.

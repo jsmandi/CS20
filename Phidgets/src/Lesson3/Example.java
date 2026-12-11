@@ -3,7 +3,7 @@ package Lesson3;
 //Add Phidgets Library
 import com.phidget22.*;
 
-public class Practice {
+public class Example {
 
  public static void main(String[] args) throws Exception {
 
